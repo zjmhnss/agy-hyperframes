@@ -1,0 +1,21 @@
+{
+  "command": "node",
+  "args": ["server.mjs"],
+  "env": {
+    "NODE_USE_ENV_PROXY": "0"
+  },
+  "restart_policy": "always",
+  "display_name": "HyperFrames 导演台",
+  "description": "OP-DSH 多轨 HTML/GSAP 视频创作工作台：实时监看屏、24-LED 矩阵、可擦洗时间轴、素材管理、Studio 预览与本地 MP4 导出。",
+  "has_web_ui": true,
+  "ui_config": {
+    "display_name": "HyperFrames 导演台",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "HyperFrames 导演台"
+      }
+    ]
+  }
+}

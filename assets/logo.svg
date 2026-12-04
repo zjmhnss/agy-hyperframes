@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="HyperFrames Director Console">
+  <!-- Safe margin ~10%: artwork spans x=12..116, y=12..116 -->
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#142D39" stroke="#FFF8ED" stroke-opacity="0.22" stroke-width="2" />
+  <!-- Top hardware timeline track & LED dots -->
+  <rect x="24" y="25" width="80" height="14" rx="5" fill="#0D1F28" />
+  <circle cx="33" cy="32" r="3" fill="#F26445" />
+  <circle cx="44" cy="32" r="3" fill="#79CDB4" />
+  <circle cx="55" cy="32" r="3" fill="#79CDB4" />
+  <rect x="65" y="29" width="31" height="6" rx="3" fill="#FFF8ED" fill-opacity="0.25" />
+  <!-- Recessed stage screen -->
+  <rect x="24" y="46" width="80" height="48" rx="9" fill="#0B1920" stroke="#79CDB4" stroke-opacity="0.35" stroke-width="1.5" />
+  <!-- Vermilion play emblem -->
+  <polygon points="56,57 56,83 78,70" fill="#F26445" />
+  <!-- Bottom scrub ruler -->
+  <rect x="24" y="101" width="80" height="6" rx="3" fill="#234656" />
+  <rect x="24" y="101" width="42" height="6" rx="3" fill="#F26445" />
+  <rect x="64" y="98" width="4" height="12" rx="2" fill="#FFF8ED" />
+</svg>

@@ -1,0 +1,55 @@
+{
+  "name": "agy-hyperframes",
+  "version": "0.14.9-agy.1",
+  "description": "Antigravity 原生 HTML/GSAP 视频创作工作台：内置 OP-DSH 多轨实体导演台（Sidecar UI）、MCP 工程与渲染工具及官方 HyperFrames 23 项技能，支持实时分镜预演、Studio 预览与本地 MP4 导出。",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/build-web.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test \"test/*.test.mjs\"",
+    "deploy": "node scripts/deploy-plugin.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "plugin",
+    "sidecar",
+    "mcp",
+    "skills",
+    "hyperframes",
+    "html-video",
+    "gsap",
+    "motion-graphics"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/zjmhnss/agy-hyperframes#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zjmhnss/agy-hyperframes.git"
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "dependencies": {
+    "fflate": "0.8.3",
+    "proper-lockfile": "4.1.2",
+    "yaml": "^2.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/proper-lockfile": "4.1.4",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "esbuild": "^0.25.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "agy-hyperframes",
+  "displayName": "HyperFrames 导演台",
+  "version": "0.14.9-agy.1",
+  "description": "面向 Antigravity 的非官方 HTML/GSAP 视频创作工作台插件（社区移植版）：内置 OP-DSH 多轨实体导演台（Sidecar UI）、MCP 工程与渲染工具及官方 HyperFrames 23 项技能，支持实时分镜预演、Studio 预览与本地 MP4 导出。",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/zjmhnss/agy-hyperframes#readme",
+  "repository": "https://github.com/zjmhnss/agy-hyperframes",
+  "suggestedPrompts": [
+    "检查 HyperFrames 渲染环境状态，并创建一个 8 秒的产品亮点视频工程",
+    "打开 HyperFrames 导演台中的项目，制作一段 16:9 产品介绍动画并导出 MP4",
+    "用 HyperFrames 技能从零编写一个带数据图表的科技感开场视频"
+  ],
+  "author": "STARDUSTLC666 (upstream) / zjmhnss (Antigravity port)"
+}
